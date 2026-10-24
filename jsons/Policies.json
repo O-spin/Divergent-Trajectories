@@ -11,7 +11,7 @@
             "Scientific": 5
         },
         "uniques": [
-            "[+3 Culture] [in capital]",
+            "[+1 Culture] [in capital]",
             "[-25]% Culture cost of natural border growth [in all cities]",
             "Only available <before adopting [Liberty]>"
         ],
@@ -54,7 +54,7 @@
             "Scientific": 10
         },
         "uniques": [
-                "[+1 Culture] [in all cities]", 
+                "Can build [all] improvements at a [+25]% rate",
                 "Only available <before adopting [Tradition]>"
             ],
         "policies": [
