@@ -129,7 +129,7 @@
 	{
 		"columnNumber": 3,
 		"era": "Classical era",
-		"techCost": 105,
+		"techCost": 85,
 		"buildingCost": 75,
 		"wonderCost": 250,
 		"techs": [
@@ -145,7 +145,7 @@
 	{
 		"columnNumber": 4,
 		"era": "Classical era",
-		"techCost": 175,
+		"techCost": 125,
 		"buildingCost": 100,
 		"wonderCost": 250,
 		"techs": [
@@ -203,7 +203,7 @@
 	{
 		"columnNumber": 5,
 		"era": "Classical era",
-		"techCost": 175,
+		"techCost": 140,
 		"buildingCost": 100,
 		"wonderCost": 250,
 		"techs": [
