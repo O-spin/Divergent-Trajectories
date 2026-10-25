@@ -316,7 +316,6 @@
 			"techs": [
 				{
 				"name": "Provisioning",
-				"cost": 375,
 				"row": 7,
 				"prerequisites": ["Compass", "Guilds"],
                 "uniques": ["[+1] Movement <for [Galleass] units>", "[-50]% weight to this choice for AI decisions","Only available <before discovering [Education]>"],
