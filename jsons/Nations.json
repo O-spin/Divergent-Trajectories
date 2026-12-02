@@ -347,7 +347,7 @@
 		"uniqueName": "Bushido",
 		"uniques": [
 			"No damage penalty for wounded units <for [non-[Air]] units>",
-            "[+1 Culture] from every [Coast]"
+            "[+1 Culture] from every [{non-[resource]} {Coast}]"
 		],
 		"cities": ["Kyoto","Osaka","Tokyo","Satsuma","Kagoshima","Nara","Nagoya","Izumo","Nagasaki","Yokohama",
 			"Shimonoseki","Matsuyama","Sapporo","Hakodate","Ise","Toyama","Fukushima","Suo","Bizen","Echizen",
