@@ -87,9 +87,10 @@
 	},
 	{
 		"name": "Stonehenge",
-		"faith": 5,
+		"faith": 6,
 		"isWonder": true,
 		"greatPersonPoints": {"Great Engineer": 1},
+		"uniques": ["[-15]% Culture cost of natural border growth [in all cities]","[-15]% Gold cost of acquiring tiles [in all cities]"],
 		"requiredTech": "Calendar",
 		"quote": "'Time crumbles things; everything grows old and is forgotten under the power of time' - Aristotle"
 	},
@@ -221,10 +222,9 @@
 	{
 		"name": "Temple Herds",
 		"culture": 1,
-		"gold": 1,
 		"greatPersonPoints": {"Great Merchant": 1},
 		"isWonder": true,
-		"uniques": ["[+1 Food, +2 Faith] from every [Pasture] <in this city>"],
+		"uniques": ["[+1 Food, +1 Faith] from every [Pasture] <in this city>"],
 		"requiredTech": "Selective Breeding",
 		"quote": "'I made for thee a herd ... supplied with plentiful cattle without number, in order to present them to thy ka at all thy feasts.' - Great Harris Papyrus"
 	},
@@ -249,8 +249,7 @@
 		"isWonder": true,
 		"uniques": ["Must be next to [Coast]", "[+1] Movement <for [{Military} {Water}] units>",
 			"[+1] Sight <for [{Military} {Water}] units>", 
-			"[+1 Food] from [Coast] tiles [in this city]", 
-			"[+1 Food] from [Fish] tiles [in this city]"
+			"[+2 Food] from [{[resource]} {Water}] tiles [in this city]"
 		],
 		"requiredTech": "Optics",
 		"quote": "'They that go down to the sea in ships, that do business in great waters; these see the works of the Lord, and his wonders in the deep.' - The Bible, Psalms 107:23-24"
@@ -709,10 +708,11 @@
 	},
 	{
 		"name": "Angkor Wat",
+		"science": 3,
 		"culture": 1,
 		"greatPersonPoints": {"Great Engineer": 1},
 		"isWonder": true,
-		"uniques": ["[-25]% Culture cost of natural border growth [in all cities]","[-25]% Gold cost of acquiring tiles [in all cities]"],
+		"uniques": ["Gain [10] Influence per turn with City-States you could demand tribute from", "City-State territory always counts as friendly territory"],
 		"requiredTech": "Education",
 		"quote": "'The temple is like no other building in the world. It has towers and decoration and all the refinements which the human genius can conceive of.' - Antonio da Magdalena"
 	},
